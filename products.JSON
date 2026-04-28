@@ -1,0 +1,30 @@
+{
+  "Meva" : {
+               "Anor"    : "18000",
+               "Olma"    : "12000",
+               "Banan"   : "22000",
+               "Gilos"   : "25000",
+               "Mandalin": "20000"
+           },
+  "Shirinlik" : {
+                  "Tort": "30000",
+                  "Piroq": "15000",
+                  "Napalyon": "20000",
+                  "Biscuit": "25000",
+                  "Pechoniy": "28000"
+               },
+  "Ichimliklar": {
+                   "Maxito"    : "14000",
+                   "sprite"    : "12000",
+                   "Fanta"     : "15000",
+                   "coca-cola" : "15000",
+                   "Dena"      : "13000"
+                },
+  "Ovaqat": {
+              "Palov"      : "20000",
+              "Manti"      : "20000",
+              "Shorva"     : "15000",
+              "Lag'man"    : "25000",
+              "Tuxum barak": "20000"
+  }
+}
